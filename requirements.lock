@@ -1,0 +1,4 @@
+python3 -m venv .venv && source .venv/bin/activate
+pip install --upgrade pip pip-tools
+pip-compile --generate-hashes --output-file=requirements.lock requirements.txt
+deactivate
